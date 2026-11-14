@@ -2,9 +2,9 @@
 
 **Cybersecurity Analyst Intern @ LOG(N) Pacific** · Aspiring SOC Analyst
 
-I investigate real alerts end to end in Microsoft Sentinel and Defender for Endpoint: triage, KQL hunting, verdict, and containment. Highlights: building custom detection rules, finding and closing a gap in my own detections, remediating High-severity vulnerabilities on Windows and Linux with Tenable, and an AI agent that hunts threats in plain English.
+I investigate real alerts end to end in Microsoft Sentinel and Defender for Endpoint: triage, KQL hunting, verdict, and containment. Highlights: building custom detection rules, finding and closing a gap in my own detections, remediating High-severity vulnerabilities on Windows and Linux with Tenable, hardening Windows 11 from 37.7% to 90.7% DISA STIG compliance, and an AI agent that hunts threats in plain English.
 
-`Microsoft Sentinel` · `Defender for Endpoint` · `KQL` · `Tenable` · `Azure` · `MITRE ATT&CK` · `Incident Response` · `Vulnerability Management` · `Linux` · `Bash` · `PowerShell`
+`Microsoft Sentinel` · `Defender for Endpoint` · `KQL` · `Tenable` · `Azure` · `MITRE ATT&CK` · `Incident Response` · `Vulnerability Management` · `DISA STIG` · `Linux` · `Bash` · `PowerShell`
 
 ## Threat Hunting, Incident Response & Security Operations
 
@@ -17,6 +17,7 @@ I investigate real alerts end to end in Microsoft Sentinel and Defender for Endp
 
 ## Vulnerability Management
 
+- **[Windows 11 DISA STIG Compliance: Audit, Fix, Re-Audit](https://github.com/jasonstokes1/windows11-disa-stig-remediation)** - Audited a default Windows 11 build against the DISA STIG with Tenable and raised compliance from 37.7% to 90.7% across 16 audits. Fixed 136 failed rules with PowerShell, each with a rollback script and a re-audit to verify, cutting the most severe (CAT I) failures from 12 to 2. Documented the 13 rules that could not be fixed on this machine, with evidence and the production fix, instead of forcing a pass.
 - **[RDP Vulnerability Remediation: Find, Prove, Fix](https://github.com/jasonstokes1/rdp-vulnerability-remediation)** - Traced Tenable findings on an internet-facing Windows server to 3,435 failed RDP logins in Sentinel, rebuilt the same weaknesses on my own Azure VM, and fixed them with PowerShell and patching (High vulnerabilities 5 → 0, verified by rescan). Then locked RDP down with a network security group, cutting unsolicited internet connections from 229 to 0.
 - **[Linux SSH Vulnerability Remediation: Find, Prove, Fix](https://github.com/jasonstokes1/linux-ssh-vulnerability-remediation)** - Found an internet-facing Linux server that no vulnerability scanner was covering and proved 5,779 SSH password attacks against it in Defender (82% against root, none successful). Rebuilt it on my own Azure VM and fixed it with bash: installed missing security updates (High vulnerabilities 2 → 0) and moved SSH to key-only logins, blocking password guessing. Verified by rescan.
 - **[Vulnerability Management Program Implementation](https://github.com/jasonstokes1/Vulnerability-Management-Program/tree/main)** - Built a vulnerability management program from scratch: policy, stakeholder buy-in, change-board approval, and Tenable authenticated scans. Six remediation rounds cut vulnerabilities 81% (26 → 5) and resolved 100% of critical findings.
