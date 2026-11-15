@@ -39,6 +39,7 @@ I investigate real alerts end to end in Microsoft Sentinel and Defender for Endp
 
 - CompTIA Security+
 - Google Cybersecurity Professional Certificate
+- Google Data Analytics Professional Certificate
 - B.S. Computer Information Systems in Cybersecurity, Texas A&M University-Victoria (expected December 2026)
 - A.A. Computer Information Systems, Houston Community College
 
