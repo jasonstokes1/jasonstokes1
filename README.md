@@ -1,6 +1,6 @@
 # <a href="https://www.linkedin.com/in/jason-stokes-50144518a/">Jason Stokes</a>'s IT and Cybersecurity Project Portfolio
 
-**Cybersecurity Analyst Intern @ LOG(N) Pacific** · Aspiring SOC Analyst
+**Cyber Security Support Analyst (Vulnerability Management & SecOps Intern) @ LOG(N) Pacific** · Aspiring SOC Analyst
 
 I investigate real alerts end to end in Microsoft Sentinel and Defender for Endpoint: triage, KQL hunting, verdict, and containment. Highlights: building custom detection rules, finding and closing a gap in my own detections, remediating High-severity vulnerabilities on Windows and Linux with Tenable, hardening Windows 11 from 37.7% to 90.7% DISA STIG compliance, and an AI agent that hunts threats in plain English.
 
@@ -8,7 +8,7 @@ I investigate real alerts end to end in Microsoft Sentinel and Defender for Endp
 
 ## Threat Hunting, Incident Response & Security Operations
 
-- **[SOC Analyst Investigations: LOG(N) Pacific Internship](https://github.com/jasonstokes1/soc-analyst-portfolio)** - Four alert-to-verdict investigations in Sentinel and Defender: password spraying (including a detection gap I found and closed with a new rule), a stolen admin password that let attackers turn a server into an attack tool with a brute-forcer disguised as Chrome, a ransomware attack chain with device isolation, and a Linux tool-download case.
+- **[SOC Analyst Investigations: LOG(N) Pacific Internship](https://github.com/jasonstokes1/soc-analyst-portfolio)** - Five alert-to-verdict investigations in Sentinel and Defender: password spraying (including a detection gap I found and closed with a new rule), a stolen admin password that let attackers turn a server into an attack tool with a brute-forcer disguised as Chrome, a ransomware attack chain with device isolation, a Linux tool-download case, and a 30-incident queue triaged by attacker (19 IPs, 21 servers), then my own rule tuned so one break-in creates one alert instead of up to 168.
 - **[Defender Custom Detection Rules: Automatic Isolation](https://github.com/jasonstokes1/mde-custom-detection-auto-isolation)** - Built two Microsoft Defender for Endpoint custom detection rules that catch an attacker creating a backdoor admin account and respond on their own: one collects forensic evidence, the other isolates the machine. Filtered on the Administrators SID to cut false positives by 73% (290 alerts a month down to 79), then proved it with a timed live test: attack to contained in about 2 minutes 10 seconds, with no human involved.
 - **[PHP2Shell: Web Server Compromise to Data Theft](https://github.com/jasonstokes1/PHP2Shell-The-Hartwell-Breach)** - Reconstructed the compromise of a medical group's WordPress server across seven Sentinel log sources with KQL: an attacker exploited a PHP vulnerability, planted a hidden webshell, stole the database password and user password hashes, and smuggled the data out inside the webshell's own replies (4,004 bytes at the exact second of the theft). Also proved what failed: 8,005 monitoring records written after the attacker tried to shut monitoring off, and no lateral movement, validated with a control query.
 - **[Operation QUARTZFANG: AI-Orchestrated Espionage (SSRF to Exfiltration)](https://github.com/jasonstokes1/Operation-QUARTZFANG)** - Reconstructed an AI-run espionage attack on a chip-design firm: an AI agent broke in through a web vulnerability, stole saved passwords, and exfiltrated confidential data in about two hours, with a human approving each stage. Traced all four servers across nine Sentinel log sources with KQL, disproved two of the AI's own fabricated claims against the servers' records, and wrote detections and containment steps.
@@ -34,6 +34,13 @@ I investigate real alerts end to end in Microsoft Sentinel and Defender for Endp
 ## Agentic AI Security Engineering
 
 - **[Agentic AI SOC Analyst](https://github.com/jasonstokes1/agentic-ai-soc-analyst)** - Natural-language threat hunting across Azure Log Analytics and Microsoft Defender. Plans its own KQL queries, maps findings to MITRE ATT&CK with graded confidence, and isolates compromised hosts only after human authorization. Demonstrated across macOS, Windows PowerShell, Visual Studio, and Linux.
+
+## Certifications & Education
+
+- CompTIA Security+
+- Google Cybersecurity Professional Certificate
+- B.S. Computer Information Systems in Cybersecurity, Texas A&M University-Victoria (expected December 2026)
+- A.A. Computer Information Systems, Houston Community College
 
 <hr/>
 
