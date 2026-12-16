@@ -1,6 +1,6 @@
 # <a href="https://www.linkedin.com/in/jason-stokes-50144518a/">Jason Stokes</a>'s IT and Cybersecurity Project Portfolio
 
-**Cyber Security Support Analyst (Vulnerability Management & SecOps Intern) @ LOG(N) Pacific** · Aspiring SOC Analyst
+**Cyber Security Analyst (Intern) @ LOG(N) Pacific** · Aspiring SOC Analyst
 
 I investigate real alerts end to end in Microsoft Sentinel and Defender for Endpoint: triage, KQL hunting, verdict, and containment. Highlights: building custom detection rules, finding and closing a gap in my own detections, remediating High-severity vulnerabilities on Windows and Linux with Tenable, hardening Windows 11 from 37.7% to 90.7% DISA STIG compliance, and an AI agent that hunts threats in plain English.
 
